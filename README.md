@@ -1,8 +1,8 @@
 # Wallpapers
 
-Website: https://i-am-mallikarjuna.github.io/wallpapers/
+Website: https://i-am-mallikarjuna.github.io/arts/
 
-Original files are in [Releases](https://github.com/i-am-mallikarjuna/wallpapers/releases) and stay exactly as uploaded.
+Original files are in [Releases](https://github.com/i-am-mallikarjuna/arts/releases) and stay exactly as uploaded.
 Tap a picture to open its full preview.
 
 <table>
@@ -32,6 +32,6 @@ or commit a change. To update them by hand, open **Actions → Previews → Run 
 
 ## Changing the order
 
-Open [order.txt](https://github.com/i-am-mallikarjuna/wallpapers/edit/main/order.txt), move the names up or down and tap
+Open [order.txt](https://github.com/i-am-mallikarjuna/arts/edit/main/order.txt), move the names up or down and tap
 **Commit changes**. The website and this gallery follow that order a minute or two later.
 New sketches are added at the top.
