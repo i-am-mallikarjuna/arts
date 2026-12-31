@@ -1,4 +1,4 @@
-# Wallpapers
+# Arts
 
 Website: https://i-am-mallikarjuna.github.io/arts/
 
